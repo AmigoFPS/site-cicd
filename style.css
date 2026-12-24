@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #1f2328;
+  background: #f6f8fa;
+}
+
+main {
+  max-width: 640px;
+  margin: 64px auto;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #d1d9e0;
+  border-radius: 8px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.status {
+  color: #59636e;
+}
