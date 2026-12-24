@@ -1,0 +1,17 @@
+{
+  "name": "site-cicd",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint:html": "html-validate \"public/*.html\"",
+    "lint:css": "stylelint \"public/*.css\"",
+    "lint:links": "node scripts/check-links.mjs",
+    "lint": "npm run lint:html && npm run lint:css && npm run lint:links"
+  },
+  "devDependencies": {
+    "html-validate": "^11.30.0",
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard": "^41.1.0"
+  }
+}
